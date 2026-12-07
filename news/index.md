@@ -2,6 +2,8 @@
 
 ## SLOPE 2.2.0
 
+CRAN release: 2026-11-24
+
 ### Features
 
 - support observation weights and relative alpha values

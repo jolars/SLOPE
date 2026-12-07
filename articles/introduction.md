@@ -124,9 +124,9 @@ tune
 #> trainSLOPE(x = x, y = y, q = c(0.1, 0.2), number = 5, repeats = 2)
 #> 
 #> Optimum values:
-#>     q       alpha measure      mean       se        lo        hi
-#> 1 0.2 0.001638533     mae  3.613617 0.131966  3.315089  3.912144
-#> 2 0.2 0.001973619     mse 19.535837 1.125909 16.988853 22.082821
+#>     q       alpha measure      mean        se        lo        hi
+#> 1 0.2 0.001638533     mae  3.613622 0.1319652  3.315096  3.912149
+#> 2 0.2 0.001973619     mse 19.535823 1.1259067 16.988845 22.082801
 ```
 
 ### False discovery rate
